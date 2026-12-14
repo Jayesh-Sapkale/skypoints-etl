@@ -1,0 +1,9 @@
+requirements.txt
+.venv/
+__pycache__/
+*.pyc
+*.duckdb
+*.duckdb.wal
+.pytest_cache/
+.vscode/
+.env
